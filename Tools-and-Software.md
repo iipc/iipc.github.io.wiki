@@ -1,6 +1,12 @@
-{:toc}
+In the perspective of setting up a [Web archiving chain](http://www.netpreserve.org/web-archiving-chain), the following tools are recommended and used by members of the IIPC:
 
-In the perspective of setting up a [Web archiving chain](/web-archiving-chain), the following tools are recommended and used by members of the IIPC:
+Contents
+--------
+
+* [Acquisition](#acquisition)
+* [Curator Tools](#curator-tools)
+* [Collection storage and maintenance](#collection-storage-and-maintenance)
+* [Access and finding aids](#access-and-finding-aids)
 
 Acquisition
 -----------
