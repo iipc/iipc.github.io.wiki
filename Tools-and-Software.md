@@ -1,4 +1,5 @@
-<span class="rdf-meta element-hidden" property="dc:title" content="Tools and Software"></span>
+{:toc}
+
 In the perspective of setting up a [Web archiving chain](/web-archiving-chain), the following tools are recommended and used by members of the IIPC:
 
 Acquisition
