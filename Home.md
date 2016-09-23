@@ -1,3 +1,3 @@
 Welcome to the iipc.github.io wiki!
 
-* [Tools and Software]
+* [[Tools and Software]]
