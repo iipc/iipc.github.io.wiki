@@ -72,8 +72,8 @@ More information and download: <https://sbforge.org/display/NAS/Releases+and+dow
 
 **Web Curator Tool (WCT)**, a tool for managing the selective Webharvesting process is designed for use in libraries and other collecting organisations, and supports collection by non-technical users while still allowing complete control of the Webharvesting process. The WCT is now available under the terms of the [Apache Public License](http://www.apache.org/licenses/LICENSE-2.0.html).
 Developed by the [National Library of New Zealand](http://www.natlib.govt.nz/) and the [British Library](http://www.bl.uk/) and initiated by the [International Internet Preservation Consortium](http://www.netpreserve.org/)
-Current version: WCT 1.6.1 (2014-05-09)
-More information and download:<http://webcurator.sourceforge.net/>
+Current version: WCT 1.6.2 (2016-03-15)
+More information and download:<https://github.com/DIA-NZ/webcurator>
 
 Collection storage and maintenance
 ----------------------------------
