@@ -67,7 +67,7 @@ Download: <http://slnc-dimp.github.com/Cinch/>
 
 **NetarchiveSuite**, a curator tool allowing librarians to define and control harvests of web material. The system scales from small selective harvests to harvests of entire national domains. The system is fully distributable on any number of machines and includes a secure storage module handling multiple copies of the harvested material as well as a quality assurance tool automating the quality assurance process.
 Developed by: the [Royal Library](http://www.kb.dk/en/index.html) and the [State and University Library](http://www.statsbiblioteket.dk/) in the virtual organisation [netarchive.dk](http://netarchive.dk/)
-Current version: 5.1 (2016-02-24)
+Current version: 5.2.2 (2016-11-25)
 More information and download: <https://sbforge.org/display/NAS/Releases+and+downloads>
 
 **Web Curator Tool (WCT)**, a tool for managing the selective Webharvesting process is designed for use in libraries and other collecting organisations, and supports collection by non-technical users while still allowing complete control of the Webharvesting process. The WCT is now available under the terms of the [Apache Public License](http://www.apache.org/licenses/LICENSE-2.0.html).
