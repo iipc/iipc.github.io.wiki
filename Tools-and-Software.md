@@ -1,3 +1,7 @@
+Superceded by [this Awesome List on Web Archiving](https://github.com/iipc/awesome-web-archiving).
+
+----
+
 In the perspective of setting up a [Web archiving chain](http://www.netpreserve.org/web-archiving-chain), the following tools are recommended and used by members of the IIPC:
 
 Contents
